@@ -23,7 +23,7 @@ const team = {
   },
   kento: { name: "Kento Vo", role: "Employee", image: "/kento.jpeg" },
   johnny: { name: "Johnny Wilson", role: "Employee", image: "/johnny.jpeg" },
-  squid: { name: "Sydney Serrano", role: "Social Media Marketer", image: "/squid.jpeg" },
+  squid: { name: "Sydney Serrano", role: "Social Media Marketer/Employee", image: "/squid.jpeg" },
 } as const satisfies Record<string, TeamMember>;
 
 const teamMembers: TeamMember[] = [
@@ -234,15 +234,15 @@ export default function Home() {
           <div className="bg-black/40 backdrop-blur-sm rounded-2xl p-8 md:p-12 shadow-2xl border border-white/20">
           <h1 className="text-white text-3xl md:text-4xl font-bold mb-4 drop-shadow-2xl">All Menu Items and House Rules</h1>
           <h2 className="text-white text-3xl md:text-4xl font-bold italic underline mb-4 drop-shadow-2xl">Food</h2>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Hot Dogs.. $6.00</p>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Corn Dogs.. $6.00</p>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Chicken Bake.. $6.00</p>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Cup of Noodles.. $6.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Hot Dogs.. $7.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Corn Dogs.. $7.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Chicken Bake.. $7.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Cup of Noodles.. $7.00</p>
           <h2 className="text-white text-3xl md:text-4xl font-bold italic underline mb-4 drop-shadow-2xl">Drinks</h2>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Water & Soda.. $2.00</p>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Sparkling Water.. $3.00</p>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Juice & Coffee.. $3.00</p>
-            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Energy Drink.. $4.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Water & Soda.. $3.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Sparkling Water.. $4.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Juice & Coffee.. $4.00</p>
+            <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Energy Drink.. $5.00</p>
             <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Regular Beer.. $7.00</p>
             <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">Premium Beer.. $8.00</p>
           <h2 className="text-white text-3xl md:text-4xl font-bold italic underline mb-4 drop-shadow-2xl">House Rules</h2>
@@ -260,7 +260,7 @@ export default function Home() {
             <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">4 players.. $26.00</p>
             <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">5 players.. $30.00</p>
             <p className="text-white text-xl md:text-2xl drop-shadow-lg mb-4">6 players.. $34.00</p>
-            <p className="text-white font-bold italic underline text-xl md:text-2xl drop-shadow-lg mb-4">* 1-Hour play minimum, 1/4 hour increments afterwards. *</p>
+            <p className="text-white font-bold italic underline text-xl md:text-2xl drop-shadow-lg mb-4">* 1-Hour play minimum, 15-minute increments afterwards. *</p>
             {/* This container will expand to show all menu content as you add it */}
             <div className="mt-8 space-y-4">
               {/* Add your menu items and house rules here */}
